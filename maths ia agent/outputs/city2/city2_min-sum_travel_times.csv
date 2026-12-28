@@ -1,6 +1,0 @@
-person,candidate,departure,arrival,elapsed_minutes,walking_minutes,waiting_minutes,transit_minutes
-Person1,PLACEHOLDER,10:00:00,10:18:29,18.5,9.2,3.8,5.5
-Person5,PLACEHOLDER,10:00:00,10:15:48,15.8,3.4,6.4,6.0
-Person3,PLACEHOLDER,10:00:00,10:24:35,24.6,6.8,8.1,9.7
-Person2,PLACEHOLDER,10:00:00,10:13:08,13.1,4.2,2.6,6.3
-Person4,PLACEHOLDER,10:00:00,10:12:29,12.5,5.2,2.1,5.2
