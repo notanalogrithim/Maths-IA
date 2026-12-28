@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+desktop-fly/
+gtfs_data/
+gtfs.zip
+*.osm.pbf
+*.graphml
+maths ia agent/cache/
+maths ia agent/data/
+maths ia agent/outputs/**/*.png
+~$*
